@@ -1,0 +1,24 @@
+{
+  "name": "react-node-fx-connect",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bennettamy/react-node-fx-connect.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/bennettamy/react-node-fx-connect/issues"
+  },
+  "homepage": "https://github.com/bennettamy/react-node-fx-connect#readme"
+
+  
+  }
