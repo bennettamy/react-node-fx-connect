@@ -96,9 +96,7 @@ Open your browser and visit:
 
 http://localhost:3000
 
-You should see:
 
-**Hello World!**
 
 ## 7. Stop the server
 
