@@ -1,32 +1,17 @@
 
 const http = require('http');
-const fs = require('fs');
-const path = require('path');
 
 const server = http.createServer((req, res) => {
-//    res.writeHead(200, { 'Content-Type': 'text/html' });
-//    res.end('<h1>Hello World!</h1>');
+    if (req.url === '/api/hello') {
+        res.writeHead(200, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ message: 'Hello from Node.js!' }));
+        return;
+    }
 
-
-    console.log('A request arrived!');
-    console.log('Method:', req.method);
-    console.log('URL:', req.url);
-	
-    const filePath = path.join(__dirname, '../client/index.html');
-
-    fs.readFile(filePath, 'utf8', (err, html) => {
-        if (err) {
-            res.writeHead(500);
-            res.end('Server error');
-            return;
-        }
-
-        res.writeHead(200, { 'Content-Type': 'text/html' });
-        res.end(html);
-    });
-
+    res.writeHead(404);
+    res.end('Not found');
 });
 
-server.listen(3000, () => {
-    console.log('Server running at http://localhost:3000');
+server.listen(3001, () => {
+    console.log('Node server running at http://localhost:3001');
 });
